@@ -1,71 +1,50 @@
-# Lifecycle Program: KO WEAR
+# Hi, I'm Burcu 👋
 
-**Case study · E-commerce lifecycle marketing · Klaviyo, SMS, GA4**
+**Product Marketing Manager · Lifecycle & Engagement Marketing**
 
-At KO WEAR, I built and run the lifecycle email and SMS program for about **17,000 subscribers**. Every stage of the customer journey has its own automated flow, and every message is tracked back to orders in GA4.
+I've worked in marketing for more than 15 years. Today I build lifecycle programs that turn new subscribers into loyal customers, and I measure every message against real business results.
 
-## Results
+## What I do
+
+- **Lifecycle & CRM:** automated journeys for every stage: welcome, onboarding, loyalty, birthday and anniversary, win-back
+- **Email & SMS:** an email program for about 17,000 subscribers, plus SMS campaigns
+- **Testing & measurement:** A/B tests on subject lines, offers and timing; UTM tags on every link so each message ties back to orders in GA4
+- **Go-to-market:** launches, positioning, sales collateral, and quarterly results reports for leadership
+
+## Selected results
 
 - 💰 **$297K** in online sales in the store's first year
-- 📈 Conversion rate from **0.68% to 1.18%**
-- 📦 Orders grew **18x**
-- 🚚 Shipping errors down **30%+**, with fulfillment time down to **one day**
+- 📈 Conversion rate from **0.68% to 1.18%**, after using GA4 funnel data and customer interviews to fix where people dropped off
+- 🚚 Shipping errors down **30%+** through a data-driven training program
+- 🏥 Hospital appointments up **25%** with a segmented patient journey program for Medova Hospital
+- ✉️ **38% open rate** and **2.5% click rate** at Permian INK, above Klaviyo's 2026 campaign averages
 
-## The lifecycle flows
+## Tools
 
-| Stage | Flow | What the customer gets |
-| --- | --- | --- |
-| Welcome | [Welcome offer](flows/01-welcome.html) | 10% off the first order |
-| Personal moment | [Birthday](flows/02-birthday.html) | A birthday discount, triggered by each customer's own date |
-| Milestone | [Anniversary](flows/03-anniversary.html) | A gift at the one-year mark |
-| Loyalty | Loyalty points | Points on every order, with reminders to use them |
-| Win-back | [We miss you](flows/04-win-back.html) | A reminder and a coupon for customers who haven't bought in a while |
-| All stages | [SMS messages](flows/sms.md) | Short, timely follow-ups by text |
+`Klaviyo` · `HubSpot` · `Mailchimp` · `Privy` · `GA4` · `Hotjar` · `Liquid` · `HTML email` · `Meta, Google & TikTok Ads`
 
-An on-site pop-up (Privy) captured new subscribers with the 10% welcome offer and started the welcome flow.
+## On this profile
 
-## Built to scale: reusable content blocks
+- 👖 [ko-wear-lifecycle-program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program): KO WEAR case study, the Klaviyo lifecycle program behind $297K in first-year sales, with the welcome, birthday, anniversary, and win-back flows
+- 🏥 [lifecycle-email-templates](https://github.com/BurcuGuneysu/lifecycle-email-templates): Medova Hospital case study, a patient journey program for new, registered, and long-term patients, with the emails and SMS recreated in Liquid
+- 👕 [permian-ink-email-program](https://github.com/BurcuGuneysu/permian-ink-email-program): Permian INK case study, a B2B and B2C email program for a custom printing company, from open to order
 
-Every email is built from the same set of **universal content blocks**: header, benefits bar, coupon box, CTA button, and footer. Each block is designed once and reused everywhere. New emails launch faster, the brand stays consistent, and a change like a new shipping policy is made in one place and shows up in every email.
+## Skills → Proof
 
-👉 [See the content blocks](content-blocks/)
+| Skill | Where to see it |
+| --- | --- |
+| Lifecycle journeys | [KO WEAR lifecycle flows](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#the-lifecycle-flows) |
+| Onboarding / welcome series | [KO WEAR 4-email welcome series](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#the-welcome-series) |
+| Segmentation & personalization | [Medova: three patient groups](https://github.com/BurcuGuneysu/lifecycle-email-templates#what-we-did) · [Permian INK: B2B vs. B2C](https://github.com/BurcuGuneysu/permian-ink-email-program#two-audiences-different-messages) |
+| Liquid & templates | [Medova emails in Liquid](https://github.com/BurcuGuneysu/lifecycle-email-templates/tree/main/emails) |
+| Scaling with reusable content | [KO WEAR content blocks](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program/tree/main/content-blocks) |
+| Measuring campaign success | [Permian INK funnel](https://github.com/BurcuGuneysu/permian-ink-email-program#the-funnel) · [KO WEAR measurement](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#measurement) · [Medova results](https://github.com/BurcuGuneysu/lifecycle-email-templates#result) |
+| Data-driven decisions | [KO WEAR: 0.68% → 1.18% conversion](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#how-i-fixed-the-conversion-rate) |
+| A/B testing | [KO WEAR: a test that didn't work](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#a-test-that-didnt-work) |
+| Working with developers | [KO WEAR: product color project](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#ongoing-project-making-product-colors-easy-to-understand) |
+| Operations & training | [KO WEAR: shipping training program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#shipping-training-program) |
+| Healthcare marketing | [Medova Hospital case study](https://github.com/BurcuGuneysu/lifecycle-email-templates) |
 
-## How I fixed the conversion rate
+## Contact
 
-When the online store launched, conversion was low, about **0.68%**.
-
-1. **Found where people left:** GA4 funnel data showed the drop-off points.
-2. **Asked why:** we interviewed customers, with a $50 gift card as a thank-you.
-3. **Learned two things:** shipping time mattered a lot, and many people weren't sure about their jeans size.
-4. **Acted on it:**
-   - made shipping faster, through a monthly training program for the store and operations teams built on each store's error data
-   - highlighted fast shipping on the website and in every email
-   - offered free exchanges, so size was no longer a risk
-   - rewrote the product pages
-
-Conversion went to **1.18%**, and the store reached **$297K** in its first year.
-
-## Measurement
-
-- **UTM tags on every link**, so each email and SMS ties back to orders and revenue in GA4
-- **Channel metrics:** open rate, click rate, unsubscribes
-- **Real outcome:** orders and revenue per message
-- **Quarterly reports** to ownership with findings and recommendations
-
-## A test that didn't work
-
-We tested **"buy two, get 30% off the second item"**, expecting a bigger discount to drive larger orders. It never beat a simple **10% off one item**.
-
-**Lesson:** a clear, easy offer beats a bigger but more complicated one. The customer had to commit to two products before seeing any benefit. We went back to a simple 10% off, and for big moments like Black Friday we used a straight 30% off.
-
-## Creator partnerships
-
-I built a **Meta Partnership Ads** program with 10 creators. The best-performing creator drove **500 sales of a single product**.
-
-## About these files
-
-The flows in this repo are **recreated examples** that show the structure, logic, and copy style of the program. They use **Klaviyo template tags**, which work much like Liquid (the language used by Braze and Shopify). Discount codes and links are placeholders.
-
-## Team
-
-I lead a developer and two designers and work with an outside agency. For each launch, I write the brief, set the timeline, and review the work with design so the message and the visuals tell the same story.
+[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · burcuguneysu1@gmail.com
