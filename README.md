@@ -34,10 +34,10 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 | Skill | Where to see it |
 | --- | --- |
 | Lifecycle journeys | [KO WEAR lifecycle flows](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#the-lifecycle-flows) |
-| Onboarding / welcome series | [KO WEAR 4-email welcome series](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#the-welcome-series) |
+| Onboarding journey | [KO WEAR 4-email welcome series](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#onboarding-journey-the-welcome-series) · [How I build an onboarding journey](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#how-i-build-an-onboarding-journey) |
 | Segmentation & personalization | [Medova: three patient groups](https://github.com/BurcuGuneysu/lifecycle-email-templates#what-we-did) · [Permian INK: B2B vs. B2C](https://github.com/BurcuGuneysu/permian-ink-email-program#two-audiences-different-messages) |
 | Liquid & templates | [Medova emails in Liquid](https://github.com/BurcuGuneysu/lifecycle-email-templates/tree/main/emails) |
-| Scaling with reusable content | [KO WEAR content blocks](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program/tree/main/content-blocks) |
+| Standardization & content blocks | [KO WEAR content blocks](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program/tree/main/content-blocks) |
 | Measuring campaign success | [Permian INK funnel](https://github.com/BurcuGuneysu/permian-ink-email-program#the-funnel) · [KO WEAR measurement](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#measurement) · [Medova results](https://github.com/BurcuGuneysu/lifecycle-email-templates#result) |
 | Data-driven decisions | [KO WEAR: 0.68% → 1.18% conversion](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#how-i-fixed-the-conversion-rate) |
 | A/B testing | [KO WEAR: a test that didn't work](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#a-test-that-didnt-work) |
