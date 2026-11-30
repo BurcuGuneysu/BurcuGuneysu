@@ -41,10 +41,10 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 | Measuring campaign success | [Permian INK funnel](https://github.com/BurcuGuneysu/permian-ink-email-program#the-funnel) · [KO WEAR measurement](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#measurement) · [Medova results](https://github.com/BurcuGuneysu/lifecycle-email-templates#result) |
 | Data-driven decisions | [KO WEAR: 0.68% → 1.18% conversion](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#how-i-fixed-the-conversion-rate) |
 | A/B testing | [KO WEAR: a test that didn't work](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#a-test-that-didnt-work) |
-| Working with developers | [KO WEAR: product color project](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#ongoing-project-making-product-colors-easy-to-understand) |
+| Working with developers | [KO WEAR: product color project](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#ongoing-project-making-product-colors-easy-to-understand) · [Permian INK: self-service pricing tool](https://github.com/BurcuGuneysu/permian-ink-email-program#self-service-pricing-tool) |
 | Operations & training | [KO WEAR: shipping training program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#shipping-training-program) |
 | Healthcare marketing | [Medova Hospital case study](https://github.com/BurcuGuneysu/lifecycle-email-templates) |
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · burcuguneysu1@gmail.com
+[LinkedIn](https://www.linkedin.com/in/burcuguneysu) · burcuguneysu1@gmail.com
