@@ -28,6 +28,7 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 - 👖 [ko-wear-lifecycle-program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program): KO WEAR case study, the Klaviyo lifecycle program behind $297K in first-year sales, with the welcome, birthday, anniversary, and win-back flows
 - 🏥 [lifecycle-email-templates](https://github.com/BurcuGuneysu/lifecycle-email-templates): Medova Hospital case study, a patient journey program for new, registered, and long-term patients, with the emails and SMS recreated in Liquid
 - 👕 [permian-ink-email-program](https://github.com/BurcuGuneysu/permian-ink-email-program): Permian INK case study, a B2B and B2C email program for a custom printing company, from open to order
+- - 🕶️ [sunglass-time-sales-enablement](https://github.com/BurcuGuneysu/sunglass-time-sales-enablement): Sunglass Time case study, sales collateral (brand guides and talk tracks) that helped store associates sell six premium eyewear brands
 
 ## Skills → Proof
 
