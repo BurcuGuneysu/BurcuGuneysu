@@ -17,7 +17,7 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 - 📈 Conversion rate from **0.68% to 1.18%**, after using GA4 funnel data and customer interviews to fix where people dropped off
 - 🚚 Shipping errors down **30%+** through a data-driven training program
 - 🏥 Hospital appointments up **25%** with a segmented patient journey program for Medova Hospital
-- 🕶️ Sales up **about 20%** for six premium eyewear brands after I built a sales training guide series for Sunglass Time
+- 🕶️ Sales up **about 20%** for six premium eyewear brands after I created sales collateral for Sunglass Time's store team
 - ✉️ **38% open rate** and **2.5% click rate** at Permian INK, above Klaviyo's 2026 campaign averages
 
 ## Tools
@@ -28,7 +28,7 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 
 - 👖 [ko-wear-lifecycle-program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program): KO WEAR case study, the Klaviyo lifecycle program behind $297K in first-year sales, with the welcome, birthday, anniversary, and win-back flows
 - 🏥 [lifecycle-email-templates](https://github.com/BurcuGuneysu/lifecycle-email-templates): Medova Hospital case study, a patient journey program for new, registered, and long-term patients, with the emails and SMS recreated in Liquid
-- 🕶️ [sunglass-time-sales-enablement](https://github.com/BurcuGuneysu/sunglass-time-sales-enablement): Sunglass Time case study, printed brand guides and talk tracks that helped store associates sell six premium eyewear brands
+- 🕶️ [sunglass-time-sales-enablement](https://github.com/BurcuGuneysu/sunglass-time-sales-enablement): Sunglass Time case study, sales collateral (brand guides and talk tracks) that helped store associates sell six premium eyewear brands
 - 👕 [permian-ink-email-program](https://github.com/BurcuGuneysu/permian-ink-email-program): Permian INK case study, a B2B and B2C email program for a custom printing company, from open to order
 
 ## Skills → Proof
@@ -45,7 +45,7 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 | A/B testing | [KO WEAR: a test that didn't work](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#a-test-that-didnt-work) |
 | Working with developers | [KO WEAR: product color project](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#ongoing-project-making-product-colors-easy-to-understand) · [Permian INK: self-service pricing tool](https://github.com/BurcuGuneysu/permian-ink-email-program#self-service-pricing-tool) |
 | Operations & training | [KO WEAR: shipping training program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#shipping-training-program) |
-| Sales enablement & training | [Sunglass Time: Eyewear Experience Guides](https://github.com/BurcuGuneysu/sunglass-time-sales-enablement) · [KO WEAR: shipping training program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#shipping-training-program) |
+| Sales enablement & sales collateral | [Sunglass Time: Eyewear Experience Guides](https://github.com/BurcuGuneysu/sunglass-time-sales-enablement) · [KO WEAR: shipping training program](https://github.com/BurcuGuneysu/ko-wear-lifecycle-program#shipping-training-program) |
 | Healthcare marketing | [Medova Hospital case study](https://github.com/BurcuGuneysu/lifecycle-email-templates) |
 
 ## Contact
