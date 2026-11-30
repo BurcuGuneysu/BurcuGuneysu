@@ -13,9 +13,9 @@ I've worked in marketing for more than 15 years. Today I build lifecycle program
 
 ## Selected results
 
-- 💰 **$297K** in online sales in the store's first year
-- 📈 Conversion rate from **0.68% to 1.18%**, after using GA4 funnel data and customer interviews to fix where people dropped off
-- 🚚 Shipping errors down **30%+** through a data-driven training program
+- 💰 **$297K** in online sales in the store's first year at KO WEAR
+- 📈 Conversion rate from **0.68% to 1.18%**, after using GA4 funnel data and customer interviews to fix where people dropped off at KO WEAR
+- 🚚 Shipping errors down **30%+** through a data-driven training program at KO WEAR
 - 🏥 Hospital appointments up **25%** with a segmented patient journey program for Medova Hospital
 - 🕶️ Sales up **about 20%** for six premium eyewear brands after I created sales collateral for Sunglass Time's store team
 - ✉️ **38% open rate** and **2.5% click rate** at Permian INK, above Klaviyo's 2026 campaign averages
