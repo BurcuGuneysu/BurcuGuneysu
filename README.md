@@ -62,6 +62,7 @@ I've trained in **UX/UI design** and work in **Figma**. It shapes how I market: 
 - 🎓 **Graduate Certificate in Business Administration**, Northeastern University
 - 🎨 **UX/UI Design System Bootcamp** (10 weeks), Memorisely, 2022 · certificate #000829
 - 📜 **Understanding Input Field Anatomy** and **AI: Understanding the Fundamentals of Machine Learning**, Memorisely, 2024
+- 🎓 **B.S. in Econometrics**, Gazi University
 
 ## Contact
 
